@@ -2,6 +2,8 @@
 
 $name = "holger";
 
+$index = $_GET["index"];
+
 ?>
 
 <!DOCTYPE html>
