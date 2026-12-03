@@ -1,6 +1,6 @@
 <?php
 
-$name = "holger";
+
 
 $index = $_GET["index"];
 
@@ -16,7 +16,7 @@ $index = $_GET["index"];
 <body>
     <p>
 
-    <?php echo "hej $name";?>
+    <?php echo "du har index $index";?>
 </p>
     
 </body>
