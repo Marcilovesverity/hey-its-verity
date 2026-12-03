@@ -17,8 +17,8 @@ echo $password;
 </head>
 <body>
   <form method="POST">
-    <input type="text">
-    <input type="password">
+    <input type="text"> name="username" placeholder="Username"
+    <input type="password"> name="password" placeholder="Password">
     <button type="submit">Logga in</button>
 </form>
     
