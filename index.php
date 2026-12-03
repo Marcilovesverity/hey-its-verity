@@ -1,6 +1,6 @@
 <?php
 
-$name = "holger;"
+$name = "holger" ;
 
 ?>
 
