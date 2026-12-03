@@ -1,6 +1,6 @@
 <?php
 
-$name = "holger" ;
+$name = "holger";
 
 ?>
 
@@ -14,7 +14,7 @@ $name = "holger" ;
 <body>
     <p>
 
-    <?php echo "hej";?>
+    <?php echo "hej $name";?>
 </p>
     
 </body>
